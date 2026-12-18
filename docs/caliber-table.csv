@@ -1,0 +1,6 @@
+﻿指标编码,指标名称,口径编码,口径版本,公式,成分项,单位,生效期,运营部签认,财务科签认,签认时间
+BED_OCC,床位使用率,HOSP,3,used_bed_days_hosp / bed_days * 100,住院占用床日、实有床日,%,2026-10,,,
+ALOS,平均住院日,STD,1,inpatient_days / discharges,住院人天、出院人次,天,2026-10,,,
+INSURANCE_RATIO,医保收入占比,STD,1,insurance_revenue / total_revenue * 100,医保收入、总收入,%,2026-10,,,
+COST_PER_VISIT,次均费用,STD,1,total_cost / visits,总费用、门急诊人次,元,2026-10,,,
+DEPT_REVENUE_STRUCT,科室收入结构,STD,1,dept_revenue / total_revenue * 100,科室收入、总收入,%,2026-10,,,

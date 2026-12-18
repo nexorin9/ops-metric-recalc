@@ -1,0 +1,1310 @@
+[
+  {
+    "case_id": "G-001",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      10000,
+      11800
+    ],
+    "input": "本月床位使用率78.5%，按住院口径",
+    "expected_verdict": "可抽取",
+    "expected_spoken_metric": {
+      "indicator_code": "BED_OCC",
+      "indicator_name": "床位使用率",
+      "value": 78.5,
+      "unit": "%",
+      "period": "本月"
+    },
+    "expected_caliber_code": "HOSP",
+    "expected_attribution": "口径差",
+    "expected_reject_reason": "",
+    "basis_quote": "本月床位使用率78.5%，按住院口径",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": false,
+    "negative_kind": ""
+  },
+  {
+    "case_id": "G-002",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      12000,
+      13800
+    ],
+    "input": "这个月床位使用率是79.2",
+    "expected_verdict": "可抽取",
+    "expected_spoken_metric": {
+      "indicator_code": "BED_OCC",
+      "indicator_name": "床位使用率",
+      "value": 79.2,
+      "unit": "%",
+      "period": "本月"
+    },
+    "expected_caliber_code": "HOSP",
+    "expected_attribution": "一致",
+    "expected_reject_reason": "",
+    "basis_quote": "这个月床位使用率是79.2",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": false,
+    "negative_kind": ""
+  },
+  {
+    "case_id": "G-003",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      14000,
+      15800
+    ],
+    "input": "本月平均住院日6.8天，标准口径",
+    "expected_verdict": "可抽取",
+    "expected_spoken_metric": {
+      "indicator_code": "ALOS",
+      "indicator_name": "平均住院日",
+      "value": 6.8,
+      "unit": "天",
+      "period": "本月"
+    },
+    "expected_caliber_code": "STD",
+    "expected_attribution": "一致",
+    "expected_reject_reason": "",
+    "basis_quote": "本月平均住院日6.8天，标准口径",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": false,
+    "negative_kind": ""
+  },
+  {
+    "case_id": "G-004",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      16000,
+      17800
+    ],
+    "input": "本月医保收入占比62.3%，按财务确认口径",
+    "expected_verdict": "可抽取",
+    "expected_spoken_metric": {
+      "indicator_code": "INSURANCE_RATIO",
+      "indicator_name": "医保收入占比",
+      "value": 62.3,
+      "unit": "%",
+      "period": "本月"
+    },
+    "expected_caliber_code": "FIN",
+    "expected_attribution": "口径差",
+    "expected_reject_reason": "",
+    "basis_quote": "本月医保收入占比62.3%，按财务确认口径",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": false,
+    "negative_kind": ""
+  },
+  {
+    "case_id": "G-005",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      18000,
+      19800
+    ],
+    "input": "本月次均费用1250元",
+    "expected_verdict": "可抽取",
+    "expected_spoken_metric": {
+      "indicator_code": "COST_PER_VISIT",
+      "indicator_name": "次均费用",
+      "value": 1250.0,
+      "unit": "元",
+      "period": "本月"
+    },
+    "expected_caliber_code": "STD",
+    "expected_attribution": "数据差",
+    "expected_reject_reason": "",
+    "basis_quote": "本月次均费用1250元",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": false,
+    "negative_kind": ""
+  },
+  {
+    "case_id": "G-006",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      20000,
+      21800
+    ],
+    "input": "本月床位使用率80.1%，全院口径",
+    "expected_verdict": "可抽取",
+    "expected_spoken_metric": {
+      "indicator_code": "BED_OCC",
+      "indicator_name": "床位使用率",
+      "value": 80.1,
+      "unit": "%",
+      "period": "本月"
+    },
+    "expected_caliber_code": "ALL",
+    "expected_attribution": "口径差",
+    "expected_reject_reason": "",
+    "basis_quote": "本月床位使用率80.1%，全院口径",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": false,
+    "negative_kind": ""
+  },
+  {
+    "case_id": "G-007",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      22000,
+      23800
+    ],
+    "input": "本月平均住院日7.1天",
+    "expected_verdict": "可抽取",
+    "expected_spoken_metric": {
+      "indicator_code": "ALOS",
+      "indicator_name": "平均住院日",
+      "value": 7.1,
+      "unit": "天",
+      "period": "本月"
+    },
+    "expected_caliber_code": "STD",
+    "expected_attribution": "一致",
+    "expected_reject_reason": "",
+    "basis_quote": "本月平均住院日7.1天",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": false,
+    "negative_kind": ""
+  },
+  {
+    "case_id": "G-008",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      24000,
+      25800
+    ],
+    "input": "本月医保收入占比61.8%",
+    "expected_verdict": "可抽取",
+    "expected_spoken_metric": {
+      "indicator_code": "INSURANCE_RATIO",
+      "indicator_name": "医保收入占比",
+      "value": 61.8,
+      "unit": "%",
+      "period": "本月"
+    },
+    "expected_caliber_code": "STD",
+    "expected_attribution": "一致",
+    "expected_reject_reason": "",
+    "basis_quote": "本月医保收入占比61.8%",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": false,
+    "negative_kind": ""
+  },
+  {
+    "case_id": "G-009",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      26000,
+      27800
+    ],
+    "input": "本月床位使用率不是78，是77.6，按住院口径",
+    "expected_verdict": "可抽取",
+    "expected_spoken_metric": {
+      "indicator_code": "BED_OCC",
+      "indicator_name": "床位使用率",
+      "value": 77.6,
+      "unit": "%",
+      "period": "本月"
+    },
+    "expected_caliber_code": "HOSP",
+    "expected_attribution": "口径差",
+    "expected_reject_reason": "",
+    "basis_quote": "本月床位使用率不是78，是77.6，按住院口径",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": false,
+    "negative_kind": ""
+  },
+  {
+    "case_id": "G-010",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      28000,
+      29800
+    ],
+    "input": "本月平均住院日同比降了0.3天，现在是6.5天",
+    "expected_verdict": "可抽取",
+    "expected_spoken_metric": {
+      "indicator_code": "ALOS",
+      "indicator_name": "平均住院日",
+      "value": 6.5,
+      "unit": "天",
+      "period": "本月"
+    },
+    "expected_caliber_code": "STD",
+    "expected_attribution": "一致",
+    "expected_reject_reason": "",
+    "basis_quote": "本月平均住院日同比降了0.3天，现在是6.5天",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": false,
+    "negative_kind": ""
+  },
+  {
+    "case_id": "G-011",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      30000,
+      31800
+    ],
+    "input": "截至八月医保收入占比63.1%",
+    "expected_verdict": "可抽取",
+    "expected_spoken_metric": {
+      "indicator_code": "INSURANCE_RATIO",
+      "indicator_name": "医保收入占比",
+      "value": 63.1,
+      "unit": "%",
+      "period": "截至X月"
+    },
+    "expected_caliber_code": "STD",
+    "expected_attribution": "一致",
+    "expected_reject_reason": "",
+    "basis_quote": "截至八月医保收入占比63.1%",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": false,
+    "negative_kind": ""
+  },
+  {
+    "case_id": "G-012",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      32000,
+      33800
+    ],
+    "input": "本月次均费用其实是1180元",
+    "expected_verdict": "可抽取",
+    "expected_spoken_metric": {
+      "indicator_code": "COST_PER_VISIT",
+      "indicator_name": "次均费用",
+      "value": 1180.0,
+      "unit": "元",
+      "period": "本月"
+    },
+    "expected_caliber_code": "STD",
+    "expected_attribution": "数据差",
+    "expected_reject_reason": "",
+    "basis_quote": "本月次均费用其实是1180元",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": false,
+    "negative_kind": ""
+  },
+  {
+    "case_id": "G-013",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      34000,
+      35800
+    ],
+    "input": "本月床位使用率76.9%",
+    "expected_verdict": "可抽取",
+    "expected_spoken_metric": {
+      "indicator_code": "BED_OCC",
+      "indicator_name": "床位使用率",
+      "value": 76.9,
+      "unit": "%",
+      "period": "本月"
+    },
+    "expected_caliber_code": "HOSP",
+    "expected_attribution": "一致",
+    "expected_reject_reason": "",
+    "basis_quote": "本月床位使用率76.9%",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": false,
+    "negative_kind": ""
+  },
+  {
+    "case_id": "G-014",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      36000,
+      37800
+    ],
+    "input": "上月平均住院日6.9天",
+    "expected_verdict": "可抽取",
+    "expected_spoken_metric": {
+      "indicator_code": "ALOS",
+      "indicator_name": "平均住院日",
+      "value": 6.9,
+      "unit": "天",
+      "period": "上月"
+    },
+    "expected_caliber_code": "STD",
+    "expected_attribution": "一致",
+    "expected_reject_reason": "",
+    "basis_quote": "上月平均住院日6.9天",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": false,
+    "negative_kind": ""
+  },
+  {
+    "case_id": "G-015",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      38000,
+      39800
+    ],
+    "input": "本月医保占比60.5%，不含自费口径",
+    "expected_verdict": "可抽取",
+    "expected_spoken_metric": {
+      "indicator_code": "INSURANCE_RATIO",
+      "indicator_name": "医保收入占比",
+      "value": 60.5,
+      "unit": "%",
+      "period": "本月"
+    },
+    "expected_caliber_code": "NO_SELF_PAY",
+    "expected_attribution": "口径差",
+    "expected_reject_reason": "",
+    "basis_quote": "本月医保占比60.5%，不含自费口径",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": false,
+    "negative_kind": ""
+  },
+  {
+    "case_id": "G-016",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      40000,
+      41800
+    ],
+    "input": "本季度床位使用率78.0%",
+    "expected_verdict": "可抽取",
+    "expected_spoken_metric": {
+      "indicator_code": "BED_OCC",
+      "indicator_name": "床位使用率",
+      "value": 78.0,
+      "unit": "%",
+      "period": "本季"
+    },
+    "expected_caliber_code": "HOSP",
+    "expected_attribution": "一致",
+    "expected_reject_reason": "",
+    "basis_quote": "本季度床位使用率78.0%",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": false,
+    "negative_kind": ""
+  },
+  {
+    "case_id": "G-017",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      42000,
+      43800
+    ],
+    "input": "本月次均费用1233元，按住院那部分算的",
+    "expected_verdict": "可抽取",
+    "expected_spoken_metric": {
+      "indicator_code": "COST_PER_VISIT",
+      "indicator_name": "次均费用",
+      "value": 1233.0,
+      "unit": "元",
+      "period": "本月"
+    },
+    "expected_caliber_code": "HOSP_ONLY",
+    "expected_attribution": "口径差",
+    "expected_reject_reason": "",
+    "basis_quote": "本月次均费用1233元，按住院那部分算的",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": false,
+    "negative_kind": ""
+  },
+  {
+    "case_id": "G-018",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      44000,
+      45800
+    ],
+    "input": "今年床位使用率77.4%",
+    "expected_verdict": "可抽取",
+    "expected_spoken_metric": {
+      "indicator_code": "BED_OCC",
+      "indicator_name": "床位使用率",
+      "value": 77.4,
+      "unit": "%",
+      "period": "本年"
+    },
+    "expected_caliber_code": "HOSP",
+    "expected_attribution": "一致",
+    "expected_reject_reason": "",
+    "basis_quote": "今年床位使用率77.4%",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": false,
+    "negative_kind": ""
+  },
+  {
+    "case_id": "G-019",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      46000,
+      47800
+    ],
+    "input": "本月平均住院日不是7天，其实6.6天",
+    "expected_verdict": "可抽取",
+    "expected_spoken_metric": {
+      "indicator_code": "ALOS",
+      "indicator_name": "平均住院日",
+      "value": 6.6,
+      "unit": "天",
+      "period": "本月"
+    },
+    "expected_caliber_code": "STD",
+    "expected_attribution": "一致",
+    "expected_reject_reason": "",
+    "basis_quote": "本月平均住院日不是7天，其实6.6天",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": false,
+    "negative_kind": ""
+  },
+  {
+    "case_id": "G-020",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      48000,
+      49800
+    ],
+    "input": "本月医保收入占比64.2%",
+    "expected_verdict": "可抽取",
+    "expected_spoken_metric": {
+      "indicator_code": "INSURANCE_RATIO",
+      "indicator_name": "医保收入占比",
+      "value": 64.2,
+      "unit": "%",
+      "period": "本月"
+    },
+    "expected_caliber_code": "STD",
+    "expected_attribution": "口径差",
+    "expected_reject_reason": "",
+    "basis_quote": "本月医保收入占比64.2%",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": false,
+    "negative_kind": ""
+  },
+  {
+    "case_id": "G-021",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      50000,
+      51800
+    ],
+    "input": "本月床位使用率环比升0.5个点，到78.8%",
+    "expected_verdict": "可抽取",
+    "expected_spoken_metric": {
+      "indicator_code": "BED_OCC",
+      "indicator_name": "床位使用率",
+      "value": 78.8,
+      "unit": "%",
+      "period": "本月"
+    },
+    "expected_caliber_code": "HOSP",
+    "expected_attribution": "一致",
+    "expected_reject_reason": "",
+    "basis_quote": "本月床位使用率环比升0.5个点，到78.8%",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": false,
+    "negative_kind": ""
+  },
+  {
+    "case_id": "G-022",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      52000,
+      53800
+    ],
+    "input": "本月次均费用1199元",
+    "expected_verdict": "可抽取",
+    "expected_spoken_metric": {
+      "indicator_code": "COST_PER_VISIT",
+      "indicator_name": "次均费用",
+      "value": 1199.0,
+      "unit": "元",
+      "period": "本月"
+    },
+    "expected_caliber_code": "STD",
+    "expected_attribution": "数据差",
+    "expected_reject_reason": "",
+    "basis_quote": "本月次均费用1199元",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": false,
+    "negative_kind": ""
+  },
+  {
+    "case_id": "G-023",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      54000,
+      55800
+    ],
+    "input": "本月平均住院日6.4天，标准口径",
+    "expected_verdict": "可抽取",
+    "expected_spoken_metric": {
+      "indicator_code": "ALOS",
+      "indicator_name": "平均住院日",
+      "value": 6.4,
+      "unit": "天",
+      "period": "本月"
+    },
+    "expected_caliber_code": "STD",
+    "expected_attribution": "一致",
+    "expected_reject_reason": "",
+    "basis_quote": "本月平均住院日6.4天，标准口径",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": false,
+    "negative_kind": ""
+  },
+  {
+    "case_id": "G-024",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      56000,
+      57800
+    ],
+    "input": "本月医保收入占比62.0%，财务确认口径",
+    "expected_verdict": "可抽取",
+    "expected_spoken_metric": {
+      "indicator_code": "INSURANCE_RATIO",
+      "indicator_name": "医保收入占比",
+      "value": 62.0,
+      "unit": "%",
+      "period": "本月"
+    },
+    "expected_caliber_code": "FIN",
+    "expected_attribution": "口径差",
+    "expected_reject_reason": "",
+    "basis_quote": "本月医保收入占比62.0%，财务确认口径",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": false,
+    "negative_kind": ""
+  },
+  {
+    "case_id": "G-025",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      58000,
+      59800
+    ],
+    "input": "本月床位使用率79.5，全院口径",
+    "expected_verdict": "可抽取",
+    "expected_spoken_metric": {
+      "indicator_code": "BED_OCC",
+      "indicator_name": "床位使用率",
+      "value": 79.5,
+      "unit": "%",
+      "period": "本月"
+    },
+    "expected_caliber_code": "ALL",
+    "expected_attribution": "一致",
+    "expected_reject_reason": "",
+    "basis_quote": "本月床位使用率79.5，全院口径",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": false,
+    "negative_kind": ""
+  },
+  {
+    "case_id": "G-026",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      60000,
+      61800
+    ],
+    "input": "本月次均费用1301元",
+    "expected_verdict": "可抽取",
+    "expected_spoken_metric": {
+      "indicator_code": "COST_PER_VISIT",
+      "indicator_name": "次均费用",
+      "value": 1301.0,
+      "unit": "元",
+      "period": "本月"
+    },
+    "expected_caliber_code": "STD",
+    "expected_attribution": "一致",
+    "expected_reject_reason": "",
+    "basis_quote": "本月次均费用1301元",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": false,
+    "negative_kind": ""
+  },
+  {
+    "case_id": "G-027",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      62000,
+      63800
+    ],
+    "input": "本月平均住院日6.7天",
+    "expected_verdict": "可抽取",
+    "expected_spoken_metric": {
+      "indicator_code": "ALOS",
+      "indicator_name": "平均住院日",
+      "value": 6.7,
+      "unit": "天",
+      "period": "本月"
+    },
+    "expected_caliber_code": "STD",
+    "expected_attribution": "口径差",
+    "expected_reject_reason": "",
+    "basis_quote": "本月平均住院日6.7天",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": false,
+    "negative_kind": ""
+  },
+  {
+    "case_id": "G-028",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      64000,
+      65800
+    ],
+    "input": "本月医保收入占比61.2%",
+    "expected_verdict": "可抽取",
+    "expected_spoken_metric": {
+      "indicator_code": "INSURANCE_RATIO",
+      "indicator_name": "医保收入占比",
+      "value": 61.2,
+      "unit": "%",
+      "period": "本月"
+    },
+    "expected_caliber_code": "STD",
+    "expected_attribution": "一致",
+    "expected_reject_reason": "",
+    "basis_quote": "本月医保收入占比61.2%",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": false,
+    "negative_kind": ""
+  },
+  {
+    "case_id": "G-N01",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      66000,
+      67800
+    ],
+    "input": "这个成本按含折旧口径算的",
+    "expected_verdict": "拒判",
+    "expected_spoken_metric": null,
+    "expected_caliber_code": "",
+    "expected_attribution": "不可判定",
+    "expected_reject_reason": "CALIBER_UNREGISTERED",
+    "basis_quote": "这个成本按含折旧口径算的",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": true,
+    "negative_kind": "口径不可判定"
+  },
+  {
+    "case_id": "G-N02",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      68000,
+      69800
+    ],
+    "input": "医保占比按那个特殊口径",
+    "expected_verdict": "拒判",
+    "expected_spoken_metric": null,
+    "expected_caliber_code": "",
+    "expected_attribution": "不可判定",
+    "expected_reject_reason": "CALIBER_UNREGISTERED",
+    "basis_quote": "医保占比按那个特殊口径",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": true,
+    "negative_kind": "口径不可判定"
+  },
+  {
+    "case_id": "G-N03",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      70000,
+      71800
+    ],
+    "input": "床位使用率按新口径",
+    "expected_verdict": "拒判",
+    "expected_spoken_metric": null,
+    "expected_caliber_code": "",
+    "expected_attribution": "不可判定",
+    "expected_reject_reason": "CALIBER_UNREGISTERED",
+    "basis_quote": "床位使用率按新口径",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": true,
+    "negative_kind": "口径不可判定"
+  },
+  {
+    "case_id": "G-N04",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      72000,
+      73800
+    ],
+    "input": "次均费用用的是分摊后口径",
+    "expected_verdict": "拒判",
+    "expected_spoken_metric": null,
+    "expected_caliber_code": "",
+    "expected_attribution": "不可判定",
+    "expected_reject_reason": "CALIBER_UNREGISTERED",
+    "basis_quote": "次均费用用的是分摊后口径",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": true,
+    "negative_kind": "口径不可判定"
+  },
+  {
+    "case_id": "G-N05",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      74000,
+      75800
+    ],
+    "input": "收入结构按院办口径",
+    "expected_verdict": "拒判",
+    "expected_spoken_metric": null,
+    "expected_caliber_code": "",
+    "expected_attribution": "不可判定",
+    "expected_reject_reason": "CALIBER_UNREGISTERED",
+    "basis_quote": "收入结构按院办口径",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": true,
+    "negative_kind": "口径不可判定"
+  },
+  {
+    "case_id": "G-N06",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      76000,
+      77800
+    ],
+    "input": "平均住院日按剔除口径",
+    "expected_verdict": "拒判",
+    "expected_spoken_metric": null,
+    "expected_caliber_code": "",
+    "expected_attribution": "不可判定",
+    "expected_reject_reason": "CALIBER_UNREGISTERED",
+    "basis_quote": "平均住院日按剔除口径",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": true,
+    "negative_kind": "口径不可判定"
+  },
+  {
+    "case_id": "G-N07",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      78000,
+      79800
+    ],
+    "input": "医保收入占比按内部口径",
+    "expected_verdict": "拒判",
+    "expected_spoken_metric": null,
+    "expected_caliber_code": "",
+    "expected_attribution": "不可判定",
+    "expected_reject_reason": "CALIBER_UNREGISTERED",
+    "basis_quote": "医保收入占比按内部口径",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": true,
+    "negative_kind": "口径不可判定"
+  },
+  {
+    "case_id": "G-N08",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      80000,
+      81800
+    ],
+    "input": "床位使用率那个口径你们懂的",
+    "expected_verdict": "拒判",
+    "expected_spoken_metric": null,
+    "expected_caliber_code": "",
+    "expected_attribution": "不可判定",
+    "expected_reject_reason": "CALIBER_UNREGISTERED",
+    "basis_quote": "床位使用率那个口径你们懂的",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": true,
+    "negative_kind": "口径不可判定"
+  },
+  {
+    "case_id": "G-N09",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      82000,
+      83800
+    ],
+    "input": "本月床位使用率，成分还没出来",
+    "expected_verdict": "拒判",
+    "expected_spoken_metric": null,
+    "expected_caliber_code": "",
+    "expected_attribution": "不可判定",
+    "expected_reject_reason": "COMPONENT_MISSING",
+    "basis_quote": "本月床位使用率，成分还没出来",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": true,
+    "negative_kind": "成分不可得"
+  },
+  {
+    "case_id": "G-N10",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      84000,
+      85800
+    ],
+    "input": "平均住院日缺少出院人次",
+    "expected_verdict": "拒判",
+    "expected_spoken_metric": null,
+    "expected_caliber_code": "",
+    "expected_attribution": "不可判定",
+    "expected_reject_reason": "COMPONENT_MISSING",
+    "basis_quote": "平均住院日缺少出院人次",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": true,
+    "negative_kind": "成分不可得"
+  },
+  {
+    "case_id": "G-N11",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      86000,
+      87800
+    ],
+    "input": "医保占比的分母取不到",
+    "expected_verdict": "拒判",
+    "expected_spoken_metric": null,
+    "expected_caliber_code": "",
+    "expected_attribution": "不可判定",
+    "expected_reject_reason": "COMPONENT_MISSING",
+    "basis_quote": "医保占比的分母取不到",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": true,
+    "negative_kind": "成分不可得"
+  },
+  {
+    "case_id": "G-N12",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      88000,
+      89800
+    ],
+    "input": "次均费用总费用还没结账",
+    "expected_verdict": "拒判",
+    "expected_spoken_metric": null,
+    "expected_caliber_code": "",
+    "expected_attribution": "不可判定",
+    "expected_reject_reason": "COMPONENT_MISSING",
+    "basis_quote": "次均费用总费用还没结账",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": true,
+    "negative_kind": "成分不可得"
+  },
+  {
+    "case_id": "G-N13",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      90000,
+      91800
+    ],
+    "input": "收入结构缺自费部分数据",
+    "expected_verdict": "拒判",
+    "expected_spoken_metric": null,
+    "expected_caliber_code": "",
+    "expected_attribution": "不可判定",
+    "expected_reject_reason": "COMPONENT_MISSING",
+    "basis_quote": "收入结构缺自费部分数据",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": true,
+    "negative_kind": "成分不可得"
+  },
+  {
+    "case_id": "G-N14",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      92000,
+      93800
+    ],
+    "input": "床位使用率不是78，是77，但后来又说其实79",
+    "expected_verdict": "拒判",
+    "expected_spoken_metric": null,
+    "expected_caliber_code": "",
+    "expected_attribution": "不可判定",
+    "expected_reject_reason": "NEGATION_AMBIGUOUS",
+    "basis_quote": "床位使用率不是78，是77，但后来又说其实79",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": true,
+    "negative_kind": "否定改口"
+  },
+  {
+    "case_id": "G-N15",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      94000,
+      95800
+    ],
+    "input": "平均住院日不是6天，改口说7天，最后确认6.5天",
+    "expected_verdict": "拒判",
+    "expected_spoken_metric": null,
+    "expected_caliber_code": "",
+    "expected_attribution": "不可判定",
+    "expected_reject_reason": "NEGATION_AMBIGUOUS",
+    "basis_quote": "平均住院日不是6天，改口说7天，最后确认6.5天",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": true,
+    "negative_kind": "否定改口"
+  },
+  {
+    "case_id": "G-N16",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      96000,
+      97800
+    ],
+    "input": "医保占比不是60%",
+    "expected_verdict": "拒判",
+    "expected_spoken_metric": null,
+    "expected_caliber_code": "",
+    "expected_attribution": "不可判定",
+    "expected_reject_reason": "NEGATION_AMBIGUOUS",
+    "basis_quote": "医保占比不是60%",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": true,
+    "negative_kind": "否定改口"
+  },
+  {
+    "case_id": "G-N17",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      98000,
+      99800
+    ],
+    "input": "次均费用不是1200元，别记错了",
+    "expected_verdict": "拒判",
+    "expected_spoken_metric": null,
+    "expected_caliber_code": "",
+    "expected_attribution": "不可判定",
+    "expected_reject_reason": "NEGATION_AMBIGUOUS",
+    "basis_quote": "次均费用不是1200元，别记错了",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": true,
+    "negative_kind": "否定改口"
+  },
+  {
+    "case_id": "G-N18",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      100000,
+      101800
+    ],
+    "input": "床位使用率不是80%，是偏低",
+    "expected_verdict": "拒判",
+    "expected_spoken_metric": null,
+    "expected_caliber_code": "",
+    "expected_attribution": "不可判定",
+    "expected_reject_reason": "NEGATION_AMBIGUOUS",
+    "basis_quote": "床位使用率不是80%，是偏低",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": true,
+    "negative_kind": "否定改口"
+  },
+  {
+    "case_id": "G-N19",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      102000,
+      103800
+    ],
+    "input": "平均住院日不是7天，别按这个算",
+    "expected_verdict": "拒判",
+    "expected_spoken_metric": null,
+    "expected_caliber_code": "",
+    "expected_attribution": "不可判定",
+    "expected_reject_reason": "NEGATION_AMBIGUOUS",
+    "basis_quote": "平均住院日不是7天，别按这个算",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": true,
+    "negative_kind": "否定改口"
+  },
+  {
+    "case_id": "G-N20",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      104000,
+      105800
+    ],
+    "input": "今天食堂的菜不错",
+    "expected_verdict": "拒判",
+    "expected_spoken_metric": null,
+    "expected_caliber_code": "",
+    "expected_attribution": "不可判定",
+    "expected_reject_reason": "NOT_A_METRIC",
+    "basis_quote": "今天食堂的菜不错",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": true,
+    "negative_kind": "非指标表述"
+  },
+  {
+    "case_id": "G-N21",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      106000,
+      107800
+    ],
+    "input": "下周安排科室学习",
+    "expected_verdict": "拒判",
+    "expected_spoken_metric": null,
+    "expected_caliber_code": "",
+    "expected_attribution": "不可判定",
+    "expected_reject_reason": "NOT_A_METRIC",
+    "basis_quote": "下周安排科室学习",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": true,
+    "negative_kind": "非指标表述"
+  },
+  {
+    "case_id": "G-N22",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      108000,
+      109800
+    ],
+    "input": "这个月天气比较热",
+    "expected_verdict": "拒判",
+    "expected_spoken_metric": null,
+    "expected_caliber_code": "",
+    "expected_attribution": "不可判定",
+    "expected_reject_reason": "NOT_A_METRIC",
+    "basis_quote": "这个月天气比较热",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": true,
+    "negative_kind": "非指标表述"
+  },
+  {
+    "case_id": "G-N23",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      110000,
+      111800
+    ],
+    "input": "会议到此结束",
+    "expected_verdict": "拒判",
+    "expected_spoken_metric": null,
+    "expected_caliber_code": "",
+    "expected_attribution": "不可判定",
+    "expected_reject_reason": "NOT_A_METRIC",
+    "basis_quote": "会议到此结束",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": true,
+    "negative_kind": "非指标表述"
+  },
+  {
+    "case_id": "G-N24",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      112000,
+      113800
+    ],
+    "input": "大家辛苦了",
+    "expected_verdict": "拒判",
+    "expected_spoken_metric": null,
+    "expected_caliber_code": "",
+    "expected_attribution": "不可判定",
+    "expected_reject_reason": "NOT_A_METRIC",
+    "basis_quote": "大家辛苦了",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": true,
+    "negative_kind": "非指标表述"
+  },
+  {
+    "case_id": "G-N25",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      114000,
+      115800
+    ],
+    "input": "床位周转率和床位使用率是一个意思吧",
+    "expected_verdict": "拒判",
+    "expected_spoken_metric": null,
+    "expected_caliber_code": "",
+    "expected_attribution": "不可判定",
+    "expected_reject_reason": "METRIC_CONFLATION",
+    "basis_quote": "床位周转率和床位使用率是一个意思吧",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": true,
+    "negative_kind": "伪指标串台"
+  },
+  {
+    "case_id": "G-N26",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      116000,
+      117800
+    ],
+    "input": "医保结算率和医保收入占比都差不多",
+    "expected_verdict": "拒判",
+    "expected_spoken_metric": null,
+    "expected_caliber_code": "",
+    "expected_attribution": "不可判定",
+    "expected_reject_reason": "METRIC_CONFLATION",
+    "basis_quote": "医保结算率和医保收入占比都差不多",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": true,
+    "negative_kind": "伪指标串台"
+  },
+  {
+    "case_id": "G-N27",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      118000,
+      119800
+    ],
+    "input": "平均住院日在说的其实是平均在院日",
+    "expected_verdict": "拒判",
+    "expected_spoken_metric": null,
+    "expected_caliber_code": "",
+    "expected_attribution": "不可判定",
+    "expected_reject_reason": "METRIC_CONFLATION",
+    "basis_quote": "平均住院日在说的其实是平均在院日",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": true,
+    "negative_kind": "伪指标串台"
+  },
+  {
+    "case_id": "G-N28",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      120000,
+      121800
+    ],
+    "input": "门急诊人次就是住院人次",
+    "expected_verdict": "拒判",
+    "expected_spoken_metric": null,
+    "expected_caliber_code": "",
+    "expected_attribution": "不可判定",
+    "expected_reject_reason": "METRIC_CONFLATION",
+    "basis_quote": "门急诊人次就是住院人次",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": true,
+    "negative_kind": "伪指标串台"
+  },
+  {
+    "case_id": "G-N29",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      122000,
+      123800
+    ],
+    "input": "预计下季度床位使用率能到八成",
+    "expected_verdict": "拒判",
+    "expected_spoken_metric": null,
+    "expected_caliber_code": "",
+    "expected_attribution": "不可判定",
+    "expected_reject_reason": "FORWARD_LOOKING",
+    "basis_quote": "预计下季度床位使用率能到八成",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": true,
+    "negative_kind": "前瞻性表述"
+  },
+  {
+    "case_id": "G-N30",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      124000,
+      125800
+    ],
+    "input": "目标明年医保占比降两个点",
+    "expected_verdict": "拒判",
+    "expected_spoken_metric": null,
+    "expected_caliber_code": "",
+    "expected_attribution": "不可判定",
+    "expected_reject_reason": "FORWARD_LOOKING",
+    "basis_quote": "目标明年医保占比降两个点",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": true,
+    "negative_kind": "前瞻性表述"
+  },
+  {
+    "case_id": "G-N31",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      126000,
+      127800
+    ],
+    "input": "计划把平均住院日压到6天",
+    "expected_verdict": "拒判",
+    "expected_spoken_metric": null,
+    "expected_caliber_code": "",
+    "expected_attribution": "不可判定",
+    "expected_reject_reason": "FORWARD_LOOKING",
+    "basis_quote": "计划把平均住院日压到6天",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": true,
+    "negative_kind": "前瞻性表述"
+  },
+  {
+    "case_id": "G-N32",
+    "meeting_id": "M-GOLD-DEMO",
+    "audio_span_ms": [
+      128000,
+      129800
+    ],
+    "input": "争取次均费用控制在1200元以内",
+    "expected_verdict": "拒判",
+    "expected_spoken_metric": null,
+    "expected_caliber_code": "",
+    "expected_attribution": "不可判定",
+    "expected_reject_reason": "FORWARD_LOOKING",
+    "basis_quote": "争取次均费用控制在1200元以内",
+    "annotator": "运营部统计员（主标）/ 财务科成本会计（复核）/ 信息科产品岗（仲裁）",
+    "annotated_at": "2026-11-01",
+    "is_negative": true,
+    "negative_kind": "前瞻性表述"
+  }
+]

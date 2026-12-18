@@ -1,0 +1,51 @@
+{
+  "source": "会议系统转写导出（本机 TTS 合成（真实中文语音））",
+  "meeting_id": "M202610-OPS-01",
+  "segments": [
+    {
+      "start": 2000,
+      "end": 4000,
+      "text": "床位使用率 99%",
+      "speaker": "spk0",
+      "timestamp": [
+        2000
+      ]
+    },
+    {
+      "start": 10000,
+      "end": 12942,
+      "text": "本月床位使用率是 78.5%",
+      "speaker": "spk0",
+      "timestamp": [
+        10000
+      ]
+    },
+    {
+      "start": 13842,
+      "end": 15553,
+      "text": "本月平均住院日 7.2 天",
+      "speaker": "spk1",
+      "timestamp": [
+        13842
+      ]
+    },
+    {
+      "start": 16453,
+      "end": 19219,
+      "text": "本月医保收入占比 41.0%",
+      "speaker": "spk0",
+      "timestamp": [
+        16453
+      ]
+    },
+    {
+      "start": 20119,
+      "end": 21856,
+      "text": "本月次均费用 1280 元",
+      "speaker": "spk2",
+      "timestamp": [
+        20119
+      ]
+    }
+  ]
+}

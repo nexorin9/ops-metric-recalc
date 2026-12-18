@@ -1,0 +1,35 @@
+# 环境与凭据
+.env
+.env.local
+*.secret
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# 构建产物
+build/
+dist/
+*.egg-info/
+node_modules/
+target/
+
+# 运行期数据（录音、产物、日志、缓存）
+data/
+logs/
+out/
+audit/
+*.log
+*.tmp
+*.temp
+
+# round 元数据（不属于发布内容）
+score.json
+task.json
